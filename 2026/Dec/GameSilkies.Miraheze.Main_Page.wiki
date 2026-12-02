@@ -1,0 +1,76 @@
+= GameSilkies Project =
+
+'''An independent experimental documentation project by José Flor – OzFlor.'''
+
+Official website: [https://gamesilkies.com/ gamesilkies.com]
+
+The GameSilkies Project documents naturally produced crosses between Gamefowl and Silkie chickens. Started in March 2024, it focuses on individual birds, breeding observations, development, behaviour, lineage and the preservation of original records.
+
+GameSilkies is an experimental project, not an established or officially recognised chicken breed.
+
+== About the Project ==
+
+The project documents:
+* Individual bird identities and histories.
+* Breeding observations and possible parentage, distinguishing confirmed information from uncertainty.
+* Hatching dates, growth, physical development and behaviour.
+* Flock interactions and natural development.
+* Corrections, changes in interpretation and historical records.
+
+The documentation distinguishes direct observations from interpretations and hypotheses. Unknown or unconfirmed information is not presented as established fact.
+
+'''Continuity over correctness: interpretations may change; original records remain part of the history.'''
+
+== Individual Birds ==
+
+The individual bird records form a central part of this archive.
+
+* [[Individual Birds|Individual Birds — Index]]
+* [[Individual Birds/Alpha Phoenix|Alpha Phoenix]] — Gamy3
+* [[Individual Birds/Beta Phoenix|Beta Phoenix]] — Gamy4
+* [[Individual Birds/Gamma Phoenix|Gamma Phoenix]] — Gamy5
+
+Further individual records will be added as documentation develops.
+
+== Original Records and Archives ==
+
+The wiki provides an organised reference to the project's documentation. Original observations and publications remain available through the external archives.
+
+* [https://odysee.com/@Fazenda.Mondego:5 Odysee — Fazenda Mondego Archive]
+* [https://github.com/OzFlor/poultry-logs GitHub — Poultry Logs]
+* [https://gamesilkies.wordpress.com/clarifiers-interpretation-standards/ Clarifiers and Interpretation Standards]
+* [https://odysee.com/@Fazenda.Mondego:5/Poultry-Log-Clarifiers:7 Poultry Log Clarifiers]
+
+== Documentation Principles ==
+
+* Preserve original chronology and source references.
+* Distinguish observation, interpretation and hypothesis.
+* Retain uncertainty where evidence is insufficient.
+* Correct identification errors transparently without erasing historical context.
+* Do not invent missing parentage, diagnoses, characteristics or events.
+* Keep individual bird histories traceable to their available sources.
+
+AI assistance may be used for organisation and normalisation of documentation. It is not the observer, caretaker, breeder or originator of the project.
+
+== About the Author ==
+
+'''José António Flor de Sousa — José Flor – OzFlor'''
+
+Independent naturalist poultry farmer, breeder and observer.
+
+ORCID: [https://orcid.org/0009-0001-7123-6307 0009-0001-7123-6307]
+
+Project website: [https://gamesilkies.com/ gamesilkies.com]
+
+
+== Licensing and Reuse ==
+
+'''Content on this Miraheze wiki is available under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0), unless otherwise noted.'''
+
+By contributing to this wiki, editors agree to the applicable licensing terms. Content published here may be reused and adapted under those terms, with appropriate attribution and ShareAlike conditions.
+
+The GameSilkies Project's official website and external archives have separate publication and reuse principles. Those principles do not override the CC BY-SA 4.0 licence applicable to contributions on this wiki.
+
+Official project website: [https://gamesilkies.com/ gamesilkies.com]
+
+https://gamesilkies.miraheze.org/wiki/Main_Page
