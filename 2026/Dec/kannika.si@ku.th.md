@@ -33,3 +33,15 @@ My budget is limited, so I would appreciate the least expensive reliable option 
 Thank you.
 
 José Flor (OzFlor) - GameSilkies project
+
+
+Follow up 2 Dec 26 16:36
+
+Hello,
+I am following up on my email sent on 22 October 2026 regarding DNA fingerprinting, sample suitability, and pricing for three deceased chicken samples (Right Leg Red, Gamy, and BS) for my GameSilkies breeding project.
+I have 4 additional birds to test DNA.
+Could you please let me know if your laboratory can assist with testing these feather, spur, and bone samples, and advise on the costs and submission requirements?
+Thank you for your time and assistance.
+Best regards,
+José Flor (OzFlor)
+GameSilkies project
