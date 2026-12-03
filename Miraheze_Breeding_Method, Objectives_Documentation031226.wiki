@@ -1,0 +1,206 @@
+Miraheze_Breeding_Method, Objectives_Documentation031226
+
+= Breeding Method, Objectives and Documentation =
+
+This page describes the breeding philosophy, natural methods, expectations and documentation principles of the GameSilkies Project.
+
+Official project website: [https://gamesilkies.com/ gamesilkies.com]
+
+== 1. Breeding Philosophy ==
+
+The GameSilkies Project is an independent experimental project documenting naturally produced crosses between Gamefowl and Silkie chickens.
+
+The breeding approach is based on natural mating and the observation of offspring as they develop. The project does not attempt to manufacture a predetermined result through artificial insemination, genetic engineering or artificial selection designed to guarantee particular characteristics.
+
+The intended cross direction is generally:
+
+* Silkie-type rooster × Gamefowl-type hen.
+
+This direction reflects the project's breeding preference and experimental objectives. It does not mean that every offspring necessarily has a confirmed or identical genetic background.
+
+Parentage is recorded according to available observations and evidence. Where paternity or maternity is uncertain, that uncertainty remains part of the record.
+
+== 2. What I Expect from the Cross ==
+
+The project explores the possibility of combining selected characteristics associated with both parental types.
+
+My general expectations include:
+
+* Compact body size and moderate adult weight.
+* Efficient feed consumption relative to body size.
+* A manageable and docile temperament.
+* Ornamental appearance and individual physical variation.
+* The possibility of retaining useful Silkie characteristics alongside characteristics inherited from Gamefowl.
+* Birds suitable for observation, companionship and responsible keeping.
+
+These are objectives and expectations, not guaranteed outcomes.
+
+No offspring is assumed to inherit a particular characteristic simply because one or both parents display it.
+
+Behaviour, body size, feathering, development, health and other characteristics must be observed individually and over time.
+
+== 3. Nature Determines the Outcome ==
+
+I have expectations, but I do not consider nature obligated to fulfil them.
+
+Genetics, inheritance, development, individual variation and environmental conditions all influence the resulting birds.
+
+Some offspring may resemble one parental type more strongly. Others may show combinations that were not anticipated. Certain expected characteristics may not appear at all.
+
+I accept these outcomes.
+
+The purpose of the project is not to force every bird into an ideal description. It is to observe, document and understand what actually develops.
+
+An unexpected result is not automatically a failure. It can be valuable information about inheritance and natural variation.
+
+The records must reflect the birds, not the expectations of the breeder.
+
+== 4. Natural Breeding and Reproduction ==
+
+Breeding is based on natural mating between the birds.
+
+The project records relevant information whenever available, including:
+
+* Identity and characteristics of the potential parents.
+* Observed mating or flock associations.
+* Egg identity, laying date and egg weight.
+* Incubation history and participating hens.
+* Hatching date and approximate time.
+* Birth weight and initial physical observations.
+* Any assistance provided during hatching.
+* Early development and subsequent individual history.
+
+A bird's presence in a breeding group does not, by itself, establish genetic parentage.
+
+Likewise, the hen incubating or raising a chick is not necessarily its genetic mother.
+
+Genetic parentage, incubation responsibility and chick-rearing responsibility are treated as separate pieces of information.
+
+When evidence is insufficient, parentage is recorded as probable, possible or unknown rather than presented as confirmed.
+
+== 5. Individual Bird Documentation ==
+
+Each bird is treated as an individual with its own history.
+
+Where records permit, documentation includes:
+
+* Name and identification number.
+* Hatch date and birth information.
+* Available parentage information.
+* Physical appearance and changes during development.
+* Weight measurements and their dates.
+* Behaviour and interactions with other birds.
+* Breeding and reproductive observations.
+* Health-related observations, without presenting unsupported diagnoses.
+* Significant events, injuries, treatment records and changes in care.
+* Death or other changes in status, where applicable.
+
+Observations are not automatically generalised to all birds of the same cross or generation.
+
+Two siblings may develop differently. Their records must remain individual.
+
+== 6. Logging and Record-Keeping ==
+
+The project uses chronological logs to preserve observations and events.
+
+Records may include:
+
+* Daily poultry observations.
+* Feeding and food-item counts.
+* Weight measurements.
+* Egg production and incubation.
+* Hatching and chick development.
+* Behaviour and flock interactions.
+* Environmental conditions, weather and rainfall.
+* Care interventions and administered treatments.
+* Photographs and video documentation.
+* Significant changes in individual birds.
+
+Measurements retain their original context, including dates, times, units and measurement limitations where available.
+
+An observation is not converted into a confirmed fact when the available evidence does not support that conclusion.
+
+Missing information remains missing. It is not reconstructed through assumptions.
+
+== 7. Observation, Interpretation and Hypothesis ==
+
+The documentation distinguishes three different levels of information:
+
+'''Observation'''
+
+Something directly seen, measured, photographed or recorded.
+
+'''Interpretation'''
+
+An explanation or understanding derived from one or more observations. Interpretations may change when further evidence becomes available.
+
+'''Hypothesis'''
+
+A possible explanation or prediction that has not been established.
+
+These distinctions are important in breeding documentation. For example, resemblance to a particular rooster is not proof of paternity.
+
+Corrections and revised interpretations should be traceable without silently changing the historical record.
+
+== 8. Generations and Identification ==
+
+Generational descriptions are used to organise the breeding records.
+
+F1 refers to the first documented filial generation resulting from the intended parental cross, where the available evidence supports that classification.
+
+Subsequent generations and breeding combinations must be documented according to their actual recorded ancestry.
+
+An identification number is used to distinguish individual birds. If an identification error is discovered, the correction should be documented while preserving the historical identification and the reason for the change.
+
+The project does not claim that its experimental crosses constitute an established or officially recognised breed.
+
+== 9. Animal Welfare and Responsibility ==
+
+The birds are living individuals, not merely experimental results.
+
+Their care and welfare take priority over breeding objectives or documentation.
+
+A bird is not required to reproduce, display a particular characteristic or remain in a breeding programme to justify its existence or its place in the archive.
+
+Breeding expectations do not justify unnecessary suffering or the neglect of individual care requirements.
+
+Care interventions and significant welfare observations are documented where relevant.
+
+== 10. The Role of Documentation and AI ==
+
+The original observations, measurements, photographs and decisions originate from the human observer and caretaker.
+
+AI assistance may be used to organise, normalise, structure, compare and present information.
+
+AI is not the breeder, observer, caretaker or originator of the GameSilkies Project.
+
+AI-generated interpretations must not be presented as direct observations or established biological facts.
+
+Uncertainty must be preserved rather than replaced with invented certainty.
+
+== 11. Purpose and Long-Term Preservation ==
+
+The purpose of this documentation is to preserve a traceable history of the birds and the experimental breeding process.
+
+It is intended to be useful to future readers, poultry keepers, naturalists and researchers who may wish to examine the observations, compare individual development or learn from the documented experience.
+
+The project does not promise that every conclusion will remain correct forever. New evidence may change existing interpretations.
+
+What matters is that the original observations, chronology and changes in understanding remain traceable.
+
+'''Continuity over correctness. Interpretations may change; records do not.'''
+
+== Related Pages ==
+
+* [[Main Page|GameSilkies Project]]
+* [[Individual Birds|Individual Birds — Index]]
+* [[Individual Birds/Alpha Phoenix|Alpha Phoenix]]
+* [[Individual Birds/Beta Phoenix|Beta Phoenix]]
+* [[Individual Birds/Gamma Phoenix|Gamma Phoenix]]
+
+External references:
+
+* [https://gamesilkies.com/ Official GameSilkies website]
+* [https://odysee.com/@Fazenda.Mondego:5 Odysee — Fazenda Mondego Archive]
+* [https://github.com/OzFlor/poultry-logs GitHub — Poultry Logs]
+* [https://gamesilkies.wordpress.com/clarifiers-interpretation-standards/ Clarifiers and Interpretation Standards]
