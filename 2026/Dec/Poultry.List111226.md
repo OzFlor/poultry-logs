@@ -165,4 +165,4 @@ https://gamesilkies.com
 
 This posts own URL is added after publication
 [Odysee](https://odysee.com/@Fazenda.Mondego:5/Poultry.List111226:8)
-[GitHub]()
+[GitHub](https://github.com/OzFlor/poultry-logs/blob/main/2026/Dec/Poultry.List111226.md)
