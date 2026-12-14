@@ -1,236 +1,375 @@
-GAMESILKIES DAILY POULTRY LOG — Sunday, 13 December 2026
+DAILY POULTRY LOG - Sunday, December 13, 2026
 
-Subtitle: GameSilkies development and incubation records, environmental heat stress, individual bird weights and predator-alert behaviour.
+
+Subtitle: Heat stress in long-term ICU birds, severe mobility decline and repeated flock aggression, alongside routine individual care and GameSilkies development records.
+
 
 Log period: Saturday, 12 December 2026, 19:41 – Sunday, 13 December 2026, 19:45
 
----
+Previous log ended: Friday, 11 December 2026, 20:35
 
-PROJECT ORIGIN & INDEPENDENCE
 
-GameSilkies is an independent experimental Gamefowl × Silkie crossbreeding and documentation project founded by José António Flor de Sousa (OzFlor) in March 2024.
 
-While physically operated within Thailand as a matter of geography, the project is independent and is not a Thai project. Local conditions represent ongoing obstacles to its operation. The initiative belongs to José António Flor de Sousa (OzFlor) and is published under @Fazenda.Mondego.
+Clarifiers & Interpretation
 
-Clarification: Gamefowl terminology and purpose
 
-The name Gamefowl does not establish that a bird is used for fighting, that its owner supports cockfighting, or that a breeding project has that purpose.
 
-An organisation may have its own policies or concerns, but those should be assessed against actual activities and evidence, not assumptions attached to a name.
 
-The GameSilkies birds are maintained as home pets, not for meat production or fighting.
+Odysee — Poultry Log Clarifiers
 
----
 
-ENVIRONMENT & FLOCK CONTEXT
+WordPress — Clarifiers & Interpretation Standards
+
+
+
+
+Project Origin & Independence Notice
+
+
+While physically operated within Thailand as a matter of geography, the GameSilkies project is independent and is not a Thai project. Local conditions represent ongoing obstacles to its operation. The initiative belongs to José António Flor de Sousa (OzFlor) and is published under @Fazenda.Mondego.
+
+
+
+ENVIRONMENT
+
 
 Weather and temperature
 
-- Overnight: The weather felt fresh during the middle of the night. The air-conditioning unit at number 29 next door was also noticeably quieter, consistent with cooler conditions. My pillow was wet during the first hours of the night. In Thailand, temperatures can remain hot for much of the day before dropping considerably overnight.
-- 19:38: Very hot inside the house. The two long-term ICU birds were struggling with the heat. Branquinho was particularly unwell, and I considered his survival uncertain.
 
-Pests, feed and equipment
 
-- Ant and fly activity had decreased.
-- The rat poison had been completely consumed.
-- Feed had recently been increased, and I increased it again today.
-- Ordered a 15-in-1 air-quality detector.
 
-External disturbance
+Overnight: The weather felt fresh during the middle of the night. The air-conditioning unit at number 29 next door was also noticeably quieter, consistent with cooler conditions. My pillow was wet during the first hours of the night. In Thailand, temperatures can remain hot for much of the day before dropping considerably overnight, sometimes becoming fresh, cool or cold.
 
-- 05:55: Loud music from number 25.
-- 19:36: Loud music from number 25 continued throughout the day. Party garden-colour lighting was visible. Several videos and sound-meter dB readings were recorded; some were uploaded, with others still to be uploaded.
 
-Overnight positioning
+19:38: Very hot inside the house. Branquinho was not coping well with the heat, and I considered his survival uncertain. The day had been hot, and both long-term ICU birds were struggling with the conditions.
 
-- Window bamboo stand: Alpha on the left, Beta on the right and Gamma in the middle.
-- Area 3: Branquinho was the only bird sleeping there, isolated.
 
----
 
-INCUBATION — BROODY HENS AND EGGS
 
-Location: Top of shelves and near-shelves black box.
+Insects, pests and equipment
 
-Black Red Neck
 
-Broody since 10 October 2026.
 
-- Sharing incubation with Black Neck.
-- No weight or additional entry recorded.
 
-Black Neck
+Ant and fly activity had decreased.
 
-Broody since 11 October 2026.
 
-- Sharing incubation with Black Red Neck.
-- No weight or additional entry recorded.
+The rat poison had been completely consumed.
 
-Rai — black box, red leg tag
 
-Broody since approximately 1 November 2026.
+Feed had recently been increased, and I increased it again today.
 
-- No weight or additional entry recorded.
 
-Incubation eggs
+Ordered a 15-in-1 air-quality detector.
 
-Silkieegg2 — incubation started 22 November 2026.
 
-GSegg1 — incubation started 22 November 2026.
 
-- Silkieegg2 and GSegg1 cannot be assigned to individual birds until hatching.
 
-GSegg2 — incubation started 24 November 2026.
+HUMAN / EXTERNAL ENVIRONMENT
 
-GSegg3 — incubation started 26 November 2026.
 
-GSegg4 — incubation started 27 November 2026.
 
-Retrospective weight correction from photographic timestamps and scale displays:
 
-- Original weight, 27 November 2026 at 11:53:59: 29.35g, not 28.28g.
-- Removal weight, 12 December 2026 at 14:45:34: 28.59g.
-- Post-removal weight, 13 December 2026 at 07:16:22: 28.57g.
-- Total loss from original weight to removal: 0.76g, approximately 2.59% over 15 days.
-- This reduction is consistent with moisture loss through the shell during incubation.
-- Caliper measurements remained approximately 44.6mm long × 34.2mm wide at retrieval/removal.
+05:55: Loud music from number 25.
 
-GSegg5 — incubation started 28 November 2026.
 
-GSegg6 — incubation started 30 November 2026.
+19:36: At logging time, loud music from number 25 was still playing after continuing throughout the day. Party garden-colour lighting was visible. Several videos and sound-meter dB readings were recorded; some were uploaded, with others still to be uploaded.
 
-GSegg7 — incubation started 1 December 2026.
 
-- 11:50: Confirmed no vein formation.
 
-GSegg8 — incubation started 2 December 2026.
 
-GSegg9? — possible egg from a non-F2 source; incubation started 6 December 2026.
 
-- Identity remains uncertain.
-- It is unclear whether the egg belongs to Beta Phoenix.
-- If confirmed as an F2 egg from Beta Phoenix, its identifier will become GSegg9.
-- Until then, GSegg9 remains available for future use.
+STOOLS
 
----
 
-YOUNG BIRDS AND DEVELOPMENT
+Overnight stools
 
-ID: Game3 — Ouro Preto
 
-DOB: 15 October 2026.
+Some stools may be individually documented under the relevant bird.
 
-- Morning weight: 435g ec, +12g/24h (+2.84%).
-- Sleeping weight: Not recorded.
 
-ID: Game1 — Arriba
+Gamefowls — outside:
 
-DOB: 13 October 2026.
 
-- Morning weight: 441g ec, +9g/24h (+2.08%).
-- Sleeping weight: Not recorded.
 
-ID: Game2 — Black
 
-DOB: 14 October 2026.
+No entry.
 
-- Morning weight: 461g ec, +10g/24h (+2.22%).
-- Sleeping weight: Not recorded.
 
----
 
-GAMESILKIES FOUNDATION — GAMY1 LINE
 
-Gamy1 — original gene-mother GameHen, F0
+Young Gamefowls, GameSilkies and Silkies — inside:
 
-Gamy1 was initially taken for an F0 GameSilkie, but that classification was never confirmed. DNA testing was not possible. Her name is used as the identifier for the GameSilkies project.
 
-Gamy2 is the symbolic and sentimental identifier of a Silkie rooster hatched on the day Gamy1 died.
 
-ID: Gamy3 — Alpha Phoenix, F1
 
-DOB: 13 June 2026.
+Selves: No bird slept here.
 
-- Morning weight: 993g ec, -14g/24h (-1.39%).
-- Sleeping weight: Not recorded.
-- Overnight position: Window bamboo stand, left.
 
-ID: Gamy4 — Beta Phoenix, F1
+Window bamboo stand: Alpha on the left, Beta on the right and Gamma in the middle.
 
-DOB: 14 June 2026.
 
-- Morning weight: 886g ec, +1g/24h (+0.11%).
-- Sleeping weight: 967g, between ⅓ and ¼ crop.
-- Overnight position: Window bamboo stand, right.
+Area -1: Only the Garden Table slept here, isolated. No birds slept on top; birds were present only during pre-roosting.
 
-ID: Gamy5 — Gamma Phoenix, F1
 
-DOB: 10 July 2026.
+Area 0: No entry.
 
-Primary name: Gamma Phoenix
-Valid alternative names: Vasco da Gama; Vasquinho.
 
-The name Vasco da Gama refers to his adventurous character; Vasquinho is an affectionate diminutive.
+Area 1: No entry.
 
-- Morning weight: 1200g ec, -12g/24h (-0.99%).
-- Sleeping weight: Not recorded.
-- Overnight position: Window bamboo stand, middle.
 
-Alarm behaviour and external threats
+Area 2: No entry.
 
-- 06:51: Less than four minutes before logging, Gamma was outside making a very noisy alarm call together with Beta. I was feeding Bico Preto and needed several seconds to get up carefully and hold him safely and comfortably with one arm. After opening the gate, I saw a moderately sized dog approximately two metres from the chickens. I recognised the dog and the house. The dog was mostly white with black markings, young and playful. It did not appear to intend harm, but the situation could have changed quickly; a young dog is unpredictable.
-- 07:22: Gamma sounded the alarm again. This time the trigger was a black cat from number 23 looking inside my gate.
 
-These are recorded alarm events and observed circumstances. They do not establish that the dog or cat intended to attack.
+Area 3: Branquinho was the only bird sleeping here, isolated.
 
----
 
-PROJECT RECORDING AND INTERPRETATION
 
-Primary records are based on my own observations, measurements, photographs and videos. AI is used to assist with organisation, normalisation and analysis, not as the observer, caretaker or breeder.
 
-Any assessment of the GameSilkies project should identify which source records, dates, protocols and supporting media were examined. Conclusions drawn from partial retrieval must be identified as provisional and must not be generalised to unexamined records.
+Day stools
 
-Primary records retain my original joined notation to lock numerical values with units (e.g. 463g, +2g/24h, 0.2ml), alongside AI-normalised versions where provided. Original records are released periodically.
 
----
+Some stools may be individually documented.
+
+
+
+
+30 minutes after coop opening: No entry.
+
+
+Morning: No entry.
+
+
+Afternoon: No entry.
+
+
+
+
+
+FEED AND WATER
+
+
+Individual boost: N/A.
+
+
+Water: Plan water.
+
+
+Food:
+
+
+
+
+At coop opening, served the previous day's cooked rice with garlic, chicken skeleton and 1 mm pellets.
+
+
+Usual daily feeds continued, as during the preceding months.
+
+
+
+
+
+BEHAVIOUR
+
+
+Context: This is a high-aggression flock environment.
+
+
+
+
+12:01: Pipi was isolated. While I was feeding Bico Preto, Pipi approached to fight Pequenina. Based on her current physical condition, I observed that Pipi may eventually become unable to walk if the situation continues.
+
+
+15:14: Pipi and Pequenina had fought twice today. Both were isolated on two occasions. Prolonged isolation is now also causing problems: they stop eating and remain inactive for extended periods.
+
+
+15:20: Pipi was isolated again. Within 15 seconds of being released, she went to fight Pequenina, who was isolated on the opposite side of the garden. Pipi had been inactive and then went looking for another fight. She could not support her body properly on her legs.
+
+
+19:32: Further fighting occurred but was not individually logged. During the night, I had to isolate two Silkie roosters because of fighting. Several birds flew outside into the dark during the disturbance.
+
+
+
+
+
+INDIVIDUAL BIRDS
+
+
+Weights and percentage changes are included where relevant to growing birds, sick birds or birds receiving supportive care. The usual template is morning/sleeping weight. If no weight is recorded, it was not taken and is omitted.
+
+
+Patrícia — oldest Silkie hen
+
+
+Low eyesight; under my supervision since 6 November 2026. Daily support throughout her life. Sick bird.
+
+
+
+
+No additional entry today.
+
+
+
+
+Right Wing Blue — Silkie hen
+
+
+
+
+Morning: 469g ec, +8g/24h.
+
+
+Sleeping: 519g, very full crop.
+
+
+Retrieved an egg weighing 29g from a box where she had stood for a long time.
+
+
+
+
+Young Gamecocks — long-term ICU
+
+
+Bico Preto and Branquinho were pecked on the neck by Tóly as chicks: Bico Preto twice and Branquinho once. Both are home pets receiving long-term individual care, including neck and leg work. Recovery is slow and varies between birds.
+
+
+Bico Preto — ICU since late May 2026
+
+
+Neck injury. Weighing temporarily discontinued; monitoring focuses on neck function and behaviour.
+
+
+
+
+06:35 — 25 + 75 items; 11ml soup; 2ml trace NVV salt/sugar water.
+
+
+12:17 — 80 items; 2ml plan water.
+
+
+17:50 — 20 items; went to shop.
+
+
+18:45 — 50 items; 11ml soup; 1 BIO+B12; 1ml plan water.
+
+
+
+
+He drinks sufficient water independently.
+
+
+Daily total: 250 items | 22ml soup | 5ml water | 0ml mixes.
+
+
+Branquinho — ICU since mid-October 2026
+
+
+Systematic neurological issues. Weight recording temporarily discontinued because of neurological concerns.
+
+
+
+
+06:05 — 25 items; 11ml soup; 8ml trace NVV and salt/sugar water; 1 RAINBOW tablet.
+
+
+09:12 — 25 + 12 + 9 items; 5ml + 1ml trace NVV and salt/sugar water. Soup volume not recorded. This was the worst head-shaking episode observed so far. The session was unusually long. I took him into the sun for approximately six minutes. His condition visibly improved afterwards: stronger legs, less hanging of the neck and a more alert appearance. Very gentle neck massage. When lying down, his neck was turned down, touching the body.
+
+
+11:33 — 15 + 46 items; 10ml trace NVV and salt/sugar water.
+
+
+13:23 — 15 items; 11ml soup; 5ml plan water.
+
+
+15:13 — 20 items; 3ml plan water. Food was still present in the crop before feeding. Head shaking persisted at approximately the same degree.
+
+
+17:15 — 9 items; 2ml plan water.
+
+
+17:05 — 10 dark-meat items; 5ml soup. Plan-water volume not recorded. I could not give more. His body and the house were very hot. He did not look well, and I was uncertain he would survive. I went to get a fan for him and planned to sleep beside him in case emergency intervention was needed. Stool was very wet and smelly. I considered whether he might be losing water or whether the fluid intake was excessive, although I did not think the latter was likely.
+
+
+
+
+Daily total: 186 items | 27ml soup | 34ml water | 0ml mixes.
+
+
+Time discrepancy: The final feeding is recorded at 17:05, before the preceding 17:15 entry. The original time has been retained rather than silently corrected.
+
+
+AI-assisted visual interpretation supplied in the original notes: A separate assessment based on photographs and video described Branquinho's posture, head/neck position, reduced activity and abnormal droppings as concerning, and treated his condition as potentially critical. It raised possible systemic illness, reduced intake or slowed crop/gut function, and heat stress as considerations, not confirmed diagnoses. It recommended prioritising a cooler environment, calm airflow, careful monitoring and urgent veterinary assessment. It also warned that forced feeding or fluids in a weak bird with possible crop and neurological dysfunction can carry aspiration risk. These are AI-generated suggestions, not veterinary findings or independently verified diagnoses.
+
+
+
+GENERAL OBSERVATIONS
+
+
+Historical website
+
+
+My English website from 2001 is preserved in the Internet Archive:
+
+
+https://web.archive.org/web/20020531023631/http://www.fortunecity.com/greenfield/bypass/314/english/
+
+
 
 RECORD IDENTIFICATION
 
-This entry is cross-referenced and structured under the stable identifier:
 
-GameSilkies.Log131226
+This entry is cross-referenced and structured under the stable identifier system as Poultry.Log131226.
 
-Corresponding general poultry record: Poultry.Log131226.
 
-Corresponding imagery record: Imagery.Log131226.
+Raw logs are kept privately. Corresponding Imagery.Log131226 captures were recorded on this date.
 
-Raw logs are kept privately.
 
 José Flor – OzFlor | Fazenda Mondego
 
+
 1992/2026 — Nature shares freely, so do I.
+
 Use this kindly, credit OzFlor, and keep it out of business hands.
+
 
 Suggested tags for citing or sharing this data
 
-#GameSilkies #JoseFlor #OzFlor #FazendaMondego #GamefowlSilkie #ExperimentalCrossbreeding #PoultryBreeding #NaturalBreeding #PoultryDocumentation #ChickenDevelopment #IndividualBirdRecords #PoultryBehaviour #IncubationRecords #EggIncubation #BroodyHens #F1Generation #GeneticLineage #PetChickens #LongitudinalRecords #OpenDocumentation
 
----
+#JoseFlor #OzFlor #FazendaMondego #PoultryLog #DailyPoultryLog #PoultryObservation #PoultryBehaviour #FlockManagement #ChickenCare #NaturalistPoultry #PoultryHealth #AvianRehabilitation #ICUBirds #ChickenGrowth #PoultryRecords #LongitudinalRecords #EnvironmentalMonitoring #HeatStress #BirdWelfare #OpenDocumentation
+
+
 
 GameSilkies Project — Experimental Poultry Breeding (Gamefowl × Silkie) by José Flor (OzFlor)
+
 Articles & Index: https://gamesilkies.wordpress.com
+
 
 Main archive — Imagery and Logs (since 2020): https://odysee.com/@Fazenda.Mondego:5
 
+
 Data, Website Mirror & Archives:
 
-- Poultry Logs (GitHub): https://github.com/OzFlor/poultry-logs
-- Website Mirror (GitHub): https://github.com/OzFlor/gamesilkies-website
-- 1998 Web Provenance (GitHub): https://github.com/OzFlor/fortunecity-archive
+
+
+
+Poultry Logs (GitHub): https://github.com/OzFlor/poultry-logs
+
+
+Website Mirror (GitHub): https://github.com/OzFlor/gamesilkies-website
+
+
+1998 Web Provenance (GitHub): https://github.com/OzFlor/fortunecity-archive
+
+
+
 
 José Flor – OzFlor → original observation → raw log → AI-assisted organization/normalization → published record → Odysee → @Fazenda.Mondego
 
+
+Any assessment of the GameSilkies project should identify which source records, dates, protocols and supporting media were examined. Conclusions drawn from partial retrieval must be identified as provisional and must not be generalised to unexamined records.
+
+
 Multiple platforms and archives are used to preserve and make the documentation accessible; no single platform is the sole canonical source.
+
 
 [Odysee main archive](https://odysee.com/@Fazenda.Mondego:5/Poultry.Log131226:e)
