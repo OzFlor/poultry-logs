@@ -150,6 +150,9 @@ I am not a doctor or an academic; these are personal observations and interpreta
 - Mom1 was in a much worse condition and recovered within two days.
 - Douradinho recovered following vitamin support.
 - Bico Preto and Branquinho no longer appear to need vitamins as their main form of support. My current interpretation is that their remaining difficulties may involve bone pressure rather than a continuing primary nerve problem. This remains an assessment, not a confirmed diagnosis.
+- Correction — 19 December 2026: The original entry incorrectly stated that Mom1 recovered in two days. The correct observation is that Mom1 recovered over approximately two months. This was a typing error; the corrected duration replaces the original statement.
+
+
 
 ---
 
