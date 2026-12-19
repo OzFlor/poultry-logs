@@ -148,7 +148,7 @@ I am not a doctor or an academic; these are personal observations and interpreta
 
 - In my experience, neck injuries in adult birds appeared to heal faster than similar injuries in chicks.
 - Mom1 was in a much worse condition and recovered within two days.
-- Dobradinho recovered following vitamin support.
+- Douradinho recovered following vitamin support.
 - Bico Preto and Branquinho no longer appear to need vitamins as their main form of support. My current interpretation is that their remaining difficulties may involve bone pressure rather than a continuing primary nerve problem. This remains an assessment, not a confirmed diagnosis.
 
 ---
