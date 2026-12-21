@@ -1,4 +1,4 @@
-DAILY POULTRY LIST - Sunday December 20, 2026 | Death and Assisted Hatching | Poultry.List201226
+yDAILY POULTRY LIST - Sunday December 20, 2026 | Death and Assisted Hatching | Poultry.List201226
 
 File identifier: "Poultry.List201226"
 
@@ -168,4 +168,4 @@ https://gamesilkies.com
 
 This post own URL is added after publication
 [Odysee](https://odysee.com/@Fazenda.Mondego:5/Poultry.List201226:7)
-[GitHub]()
+[GitHub](https://github.com/OzFlor/poultry-logs/blob/main/2026/Dec/Poultry.List201226.md)
