@@ -1,4 +1,4 @@
-yDAILY POULTRY LIST - Sunday December 20, 2026 | Death and Assisted Hatching | Poultry.List201226
+DAILY POULTRY LIST - Sunday December 20, 2026 | Death and Assisted Hatching | Poultry.List201226
 
 File identifier: "Poultry.List201226"
 
