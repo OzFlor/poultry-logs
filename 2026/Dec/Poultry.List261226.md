@@ -1,4 +1,4 @@
-DAILY POULTRY LIST - Thursday, December 26, 2026 | Poultry.List261226
+DAILY POULTRY LIST - Saturday, December 26, 2026 | Poultry.List261226
 
 File identifier: "Poultry.List261226"
 
