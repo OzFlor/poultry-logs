@@ -1,74 +1,122 @@
-Poultry Logs — OzFlor
+Poultry Logs — José Flor (OzFlor)
 
-An open-data longitudinal poultry research archive by José Flor – OzFlor.
+
+An independent longitudinal poultry observation and research archive.
+
 
 This repository documents poultry observations, breeding records, individual-bird histories, rehabilitation notes, reproductive observations and environmental measurements over time.
 
+
 It includes the GameSilkies Project documentation alongside the wider observation and documentation of poultry.
 
-The archive is intended to preserve original observations, longitudinal records and supporting material for future examination, comparison and non-commercial scientific research.
 
-Researcher Access and Scientific Cooperation
+The archive aims to preserve original observations, longitudinal records and supporting material for future examination, comparison, independent analysis and non-commercial scientific research.
 
-Researchers, universities, laboratories, scientific organisations and independent investigators are welcome to examine the archive and identify records of potential interest to their work.
 
-The documentation may support research enquiries in several fields:
+Researcher: José António Flor de Sousa — José Flor (OzFlor)
 
-- Animal behaviour and cognition.
-- Poultry genetics and breeding.
-- Growth and developmental biology.
-- Reproductive biology and incubation.
-- Animal welfare and rehabilitation.
-- Environmental influences on poultry.
-- Longitudinal observation and individual-animal documentation.
-- Interactions between management conditions and biological development.
+ORCID: https://orcid.org/0009-0001-7123-6307
 
-These are potential research applications, not claims that the archive has already established conclusions in these fields.
+Location: Thailand
 
-Researchers are welcome to identify particular records, request clarification, propose independent analyses and discuss potential scientific cooperation.
+Research identity: Independent naturalist poultry researcher.
 
-The archive is not restricted to university researchers. Independent researchers and non-commercial research organisations are also welcome.
 
-Research Archive and Indexing
+
+Research Archive and Documentation
+
 
 This GitHub repository is one part of a wider documentary archive.
 
-The original documentation is distributed and preserved across multiple platforms. Each platform may have its own file names, identifiers, publication dates, formats, directory structures and indexing methods.
+
+Records are published and preserved across different platforms. Each platform may have its own file names, identifiers, publication dates, formats, directory structures and indexing methods.
+
 
 The wider archive includes approximately six years of work preserved on Odysee under Fazenda Mondego.
 
-The existence of a record does not depend on whether a corresponding file is present in this GitHub repository.
 
 A record not found on GitHub must not be assumed not to exist.
 
+
+The existence of a record does not depend on whether a corresponding file is present in this GitHub repository.
+
+
 Original records and their respective sources remain important. GitHub provides an additional repository and organisational structure, not an exclusive or complete definition of the archive.
+
 
 Main archive locations
 
-- GameSilkies Project: https://gamesilkies.com
-- GitHub Poultry Logs: https://github.com/OzFlor/poultry-logs
-- Odysee archive – Fazenda Mondego: https://odysee.com/@Fazenda.Mondego:5
-- Documentation clarifications: https://gamesilkies.wordpress.com/clarifiers-interpretation-standards/
-- Researcher identification: https://orcid.org/0009-0001-7123-6307
-- Zenodo research deposit: [Insert existing Zenodo record or DOI URL]
+
+
+
+Zenodo research deposit: https://doi.org/10.5281/zenodo.25720220
+
+
+GameSilkies Project: https://gamesilkies.com
+
+
+GitHub Poultry Logs: https://github.com/OzFlor/poultry-logs
+
+
+Odysee archive — Fazenda Mondego: https://odysee.com/@Fazenda.Mondego:5
+
+
+Documentation clarifications: https://gamesilkies.wordpress.com/clarifiers-interpretation-standards/
+
+
+Researcher ORCID: https://orcid.org/0009-0001-7123-6307
+
+
+
+
+Zenodo Research Deposit
+
+
+The Poultry Logs archive is also deposited on Zenodo under a DOI-identified research record.
+
+
+DOI: https://doi.org/10.5281/zenodo.25720220
+
+
+The deposit contains several hundred Markdown (.md) documentation files originating from the longitudinal poultry archive.
+
+
+Zenodo provides an additional route for researchers to discover, access, cite and examine the documentation independently of GitHub.
+
+
+The Zenodo deposit complements the GitHub repository and the wider original archive. These platforms serve different archival, organisational and discovery purposes.
+
+
+Researchers should identify the actual records, versions and supporting source material examined in their work.
+
+
 
 Repository Structure
 
+
 The GitHub repository is progressively adopting a year/month folder structure.
+
 
 Historical records
 
+
 Records from before December 2026 remain in their existing locations in the main branch. They have not all been reorganised into year/month folders.
+
 
 December 2026 onwards
 
+
 Newer records are organised by year and month.
+
 
 Current example:
 
-"2026/Dec/"
+
+2026/Dec/
+
 
 Future periods will follow the same general structure:
+
 
 2026/
   Dec/
@@ -79,114 +127,327 @@ Future periods will follow the same general structure:
   Mar/
   ...
 
+
+
 The introduction of this structure is an organisational change within GitHub. It does not represent the beginning of the observations or the wider archive.
+
 
 Missing dates or files in a particular repository location should not automatically be interpreted as missing observations from the wider archive.
 
+
+Repository organisation, indexes and cross-platform references may evolve as the archive develops.
+
+
+
 Record Identification
+
 
 File names and identifiers help organise and cross-reference documentation. However, identical naming conventions across different platforms are not guaranteed.
 
+
 Examples of recurring identifiers include:
 
-- "Poultry.LogDDMMYY.md"
-- "GameSilkies.LogDDMMYY.md"
-- "Poultry.ListDDMMYY.md"
-- "Imagery.LogDDMMYY.md"
-- "Imagery.OriginalDDMMYY.zip"
+
+
+
+Poultry.LogDDMMYY.md
+
+
+GameSilkies.LogDDMMYY.md
+
+
+Poultry.ListDDMMYY.md
+
+
+Imagery.LogDDMMYY.md
+
+
+Imagery.OriginalDDMMYY.zip
+
+
+
 
 These are naming patterns, not a complete inventory of published records.
 
+
 Related records may be distributed across different platforms and may require cross-referencing to establish their relationship.
+
 
 When documenting a record, its actual source and location should be identified whenever available.
 
+
+
 Documentation Principles
+
 
 The archive aims to preserve observations and source material over time.
 
+
 Its documentation approach distinguishes:
 
-- Direct observations from interpretations.
-- Established information from hypotheses.
-- Confirmed records from incomplete or unresolved references.
-- Original observations from subsequent corrections or normalisation.
+
+
+
+Direct observations from interpretations.
+
+
+Established information from hypotheses.
+
+
+Confirmed records from incomplete or unresolved references.
+
+
+Original observations from subsequent corrections or normalisation.
+
+
+
 
 Uncertainty, missing information and corrections should be retained transparently rather than silently resolved.
 
+
+Conclusions should identify the records, dates and supporting material examined.
+
+
+Conclusions based on incomplete retrieval should be treated as provisional.
+
+
 AI-assisted documentation
+
 
 AI may assist with organising, normalising, comparing and analysing supplied material.
 
+
 AI is not the observer, caretaker or breeder. It must not invent observations, diagnoses or events.
+
 
 The original human observation and its source material remain the foundation of the documentation.
 
-Conclusions should identify the records, dates and supporting material examined. Conclusions based on incomplete retrieval should be treated as provisional.
+
+AI-assisted organisation or analysis does not replace verification against the original records.
+
+
 
 GameSilkies Project
 
+
 The GameSilkies Project was founded by José Flor – OzFlor in March 2024.
 
-GameSilkies is an independent experimental poultry research and documentation system involving Gamefowl and Silkie ancestry.
 
-GameSilkies is not simply defined as a cross, a recognised breed or a stabilised genetic line. It is a developing system in which multiple genetic, developmental, behavioural, reproductive and environmental variables interact.
+GameSilkies is an independent naturalist poultry research and documentation project based in Thailand.
+
+
+GameSilkies is not simply a cross. It is a developing and dynamic system in which genetic, developmental, physical, behavioural, reproductive, management and environmental variables influence one another.
+
 
 The project documents breeding decisions, individual development, physical characteristics, behaviour, health observations and relationships within the breeding population.
 
-The name Gamefowl does not establish that a bird is used for fighting, that its owner supports cockfighting, or that a breeding project has that purpose. Actual activities and evidence should determine how a project is assessed.
 
-GameSilkies is an independent project based in Thailand, not a university or institutional research programme.
+Its purpose is to observe, document and understand the development and characteristics of the birds and the interactions between the different variables involved.
+
+
+GameSilkies is not currently an established poultry breed or a stabilised genetic line. It is not a university or institutional research programme.
+
+
+Gamefowl does not mean fighting
+
+
+The name Gamefowl does not establish that a bird is used for fighting, that its owner supports cockfighting, or that a breeding project has that purpose.
+
+
+An organisation may have its own policies or concerns, but those should be assessed against actual activities and evidence, not assumptions attached to a name.
+
+
+The birds are kept as home pets, not for meat production or fighting purposes.
+
 
 Project information and documentation:
 
+
 https://gamesilkies.com
+
+
+
+Researcher Access and Scientific Cooperation
+
+
+Researchers, universities, laboratories, scientific organisations and independent investigators are welcome to examine the archive and identify records of potential interest to their work.
+
+
+The archive contains longitudinal observations and documentation that may be relevant to several scientific fields.
+
+
+Potential research applications
+
+
+
+
+Animal behaviour and cognition: individual behaviour, social relationships, aggression, handling tolerance and interactions.
+
+
+Poultry genetics and breeding: breeding records, parentage information, generations and phenotypic development.
+
+
+Growth and developmental biology: individual growth measurements, body development and longitudinal comparisons.
+
+
+Reproductive biology: egg measurements, reproductive observations and individual reproductive histories.
+
+
+Incubation and embryonic development: incubation observations, hatching records and developmental variations.
+
+
+Animal welfare and rehabilitation: individual histories, care interventions, recovery observations and behavioural changes.
+
+
+Environmental influences: temperature, ventilation, smoke exposure and other documented environmental conditions.
+
+
+Longitudinal research methods: individual-animal records, observation continuity and interactions between multiple variables.
+
+
+
+
+These are potential research applications, not claims that the archive has already established scientific conclusions in these fields.
+
+
+Invitation to researchers
+
+
+Researchers are welcome to:
+
+
+
+
+Identify particular records or datasets relevant to their work.
+
+
+Request clarification of original observations and documentation.
+
+
+Examine longitudinal records and compare individual birds.
+
+
+Propose independent analyses.
+
+
+Discuss potential research cooperation.
+
+
+Identify material suitable for scientific publications.
+
+
+Contact the researcher regarding data interpretation and source verification.
+
+
+
+
+The invitation is open to academic institutions, non-commercial research organisations and independent researchers.
+
+
+The archive is not restricted to university-affiliated researchers.
+
+
+Scientific examination and independent use of the documentation are welcome.
+
+
 
 Research Data Access, Use and Attribution
 
+
 The Poultry Logs and GameSilkies documentation are available for non-commercial research use.
+
 
 Researchers and organisations may examine and use relevant records for non-commercial scientific study, with appropriate credit to José Flor – OzFlor and the original archive.
 
+
 Access to the documentation does not transfer ownership or copyright.
 
-Photographs and videos remain subject to their respective rights. Separate permission must be arranged for their use.
+
+Photographs and videos remain subject to their respective rights holders. Separate permission must be arranged for their use.
+
 
 Commercial exploitation is not authorised.
 
-Researchers interested in using particular records are encouraged to make contact so that relevant sources, context, limitations and attribution can be established.
+
+Researchers should identify the actual records and sources used, preserve relevant context and distinguish original observations from subsequent interpretations.
+
+
+For research involving selected records, clarification and discussion of the original documentation are welcome.
+
+
 
 Scientific Cooperation and Enquiries
 
+
 I welcome enquiries from:
 
-- Poultry scientists and breeders.
-- Animal behaviour and cognition researchers.
-- Genetics and developmental biology researchers.
-- Universities and research laboratories.
-- Independent scientific investigators.
-- Organisations interested in longitudinal animal documentation.
+
+
+
+Poultry scientists and breeders.
+
+
+Animal behaviour and cognition researchers.
+
+
+Genetics and developmental biology researchers.
+
+
+Universities and research laboratories.
+
+
+Independent scientific investigators.
+
+
+Organisations interested in longitudinal animal documentation.
+
+
+
 
 Possible cooperation includes record identification, data examination, independent analysis, research proposals and scientific publications.
 
+
 The archive is independently maintained. Its existence does not imply institutional endorsement, peer review or scientific validation of every observation.
 
-Researcher: José António Flor de Sousa – José Flor (OzFlor)
+
+Researchers interested in examining the records or discussing potential cooperation are invited to make contact through:
+
+
+https://gamesilkies.com
+
+
+
+Researcher and Archive Identification
+
+
+Author: José António Flor de Sousa — José Flor (OzFlor)
+
 
 ORCID: https://orcid.org/0009-0001-7123-6307
 
-Location: Thailand
 
 Research identity: Independent naturalist poultry researcher.
 
+
+Location: Thailand.
+
+
 Repository: OzFlor/poultry-logs
+
+
+Research archive: Poultry Logs
+
 
 Project: GameSilkies Project
 
-Main website: https://gamesilkies.com
 
-For research enquiries, please use the contact facility on the GameSilkies website.
+Project website: https://gamesilkies.com
 
----
+
+Zenodo deposit: https://doi.org/10.5281/zenodo.25720220
+
+
 
 Documentation is a continuing process. Repository organisation, indexes, cross-platform references and research applications may evolve as the archive develops.
+
+
