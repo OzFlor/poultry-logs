@@ -1,5 +1,12 @@
 # IMAGERY POULTRY LOG – December 29, 2026 l Imagery.Log291226
 
+# Poultry Dominant themes:
+Branquinho's retrospective crop investigation; Bico Preto's death and care history; overnight health observations in the three young Gamefowls; flock aggression; environmental smoke and local burning; feeding and weight records.
+
+# GameSilkies Dominant themes:
+F2 chick growth and feeding; incubation management and egg records; broody-hen coordination; environmental conditions; flock aggression and health context.
+
+
 ## Images & Videos Archive – check correspondent poultry log with the same dates for images clarifications
 
 This upload contains the original photos and videos recorded during today's GameSilkies Daily Poultry Log. It serves as a permanent visual archive supporting the written observations and preserves the original files with timestamps whenever available.
