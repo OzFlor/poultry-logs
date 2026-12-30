@@ -85,7 +85,7 @@ Preservation requests and completed archival snapshots are distinct. A submitted
 
 Website: https://gamesilkies.com
 
-ORCID: https://orcid.org/1909-1901-7123-6307
+ORCID: https://orcid.org/0009-0001-7123-6307
 
 Author: José Flor – OzFlor
 Archive: Fazenda Mondego / @Fazenda.Mondego
