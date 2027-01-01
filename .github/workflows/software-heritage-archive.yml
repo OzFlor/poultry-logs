@@ -15,5 +15,6 @@ jobs:
     steps:
       - name: Request archival
         run: >-
+          https://archive.softwareheritage.org/api/1/origin/save/webhook/github/
           curl --fail-with-body --silent --show-error --request POST
           https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/OzFlor/poultry-logs/
