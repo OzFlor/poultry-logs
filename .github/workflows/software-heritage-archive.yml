@@ -1,20 +1,17 @@
 name: Archive with Software Heritage
 
 on:
-  push:
-    branches:
-      - main
-    tags:
-      - "v*"
+  schedule:
+    - cron: "0 2 * * 0"
+
+  workflow_dispatch:
 
 permissions: {}
 
 jobs:
   archive:
     runs-on: ubuntu-latest
+
     steps:
       - name: Request archival
-        run: >-
-          https://archive.softwareheritage.org/api/1/origin/save/webhook/github/
-          curl --fail-with-body --silent --show-error --request POST
-          https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/OzFlor/poultry-logs/
+        uses: sdruskat/swh-save-action@v1.0.1
