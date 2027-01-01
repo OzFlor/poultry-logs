@@ -76,11 +76,11 @@ The following files are present in the repository for December 2026. This list i
 - GameSilkies.Log031226.md
 - GameSilkies.Log041226.md
 - GameSilkies.Log051226.md
-- GameSilkies.Log221226
+- GameSilkies.Log221226.md
 - GameSilkies.ThLog051226.md
-- Miraheze_Breeding_Method, Objectives_Documentation031226.wiki
+- Miraheze_Breeding_Method,.Objectives_Documentation031226.wiki
 - Poultry-Log-Clarifiers041226.md
-- Poultry. Log.Updates041226.md
+- Poultry..Log.Updates041226.md
 - Poultry.Log031226.md
 - Poultry.Log041226.md
 - Poultry.Log051226.md

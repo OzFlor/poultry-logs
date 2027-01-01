@@ -1,0 +1,21 @@
+name: Archive source in Software Heritage
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+
+permissions: {}
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request Software Heritage archival
+        run: >-
+          curl --fail-with-body --silent --show-error
+          --request POST
+          --retry 3 --retry-all-errors --retry-delay 5 --max-time 30
+          "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/OzFlor/poultry-logs/"

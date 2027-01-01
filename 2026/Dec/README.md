@@ -304,7 +304,7 @@ Imagery Logs
 Imagery.Log201226.md — Visual documentation associated with the 20 December poultry and GameSilkies records.
 
 
-Imagery.Log251226 — Visual documentation for 25 December.
+Imagery.Log251226.md — Visual documentation for 25 December.
 
 
 Imagery.Log271226.md — Visual documentation for 27 December.
@@ -446,7 +446,7 @@ Gamy6.Father191226.md
 Retrospective examination of Beta Phoenix's egg sequence, mating observations and uncertain parentage attribution.
 
 
-Gamy6.Welcome171226
+Gamy6.Welcome171226.md
 Original welcome note for Gamy6, Cócó.
 
 
@@ -462,11 +462,11 @@ fibromelanosis301226.md
 Reference article on fibromelanosis, pigmentation and genetics in the GameSilkies project.
 
 
-D2Trio241226
+D2Trio241226.md
 Short naming note concerning the F2 trio.
 
 
-F5.Projection.Time231226
+F5.Projection.Time231226.md
 Projection of a possible F5 generation timeline based on the available hatch dates.
 
 
@@ -587,7 +587,7 @@ AI.birdsCounts121226.md
 Preliminary bird-name and identifier count from indexed records; explicitly not a complete archive-wide census.
 
 
-GameSilkies.Query171226
+GameSilkies.Query171226.md
 Internet positioning assessment of the GameSilkies project.
 
 
@@ -619,7 +619,7 @@ GameSilkies.Miraheze.Main_Page.wiki
 GameSilkies project wiki main-page content.
 
 
-Miraheze.Project:About241226
+Miraheze.Project:About241226.md
 About-page content for the GameSilkies project.
 
 
@@ -655,7 +655,7 @@ Reddit.Bans201226.md
 Earlier Reddit publishing and moderation record.
 
 
-Reddit.Ban211226
+Reddit.Ban211226.md
 Discussion of Reddit filtering and publication restrictions.
 
 
@@ -698,7 +698,7 @@ Mother111226.md — Family care and observation record, including Portuguese-lan
 
 
 
-images zip Template dec 26.md — Earlier original imagery archive template.
+images.zip.Template.dec.26.md — Earlier original imagery archive template.
 
 
 images.zip.Template.v291226.md — Updated original imagery archive template, with date and identifier placeholders.
