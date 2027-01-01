@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Poultry Logs — Independent Longitudinal Poultry Observation and GameSilkies Research Archive"
+authors:
+  - name: "José António Flor de Sousa"
+    alias: "OzFlor"
+    orcid: "https://orcid.org/0009-0001-7123-6307"
+doi: "10.5281/zenodo.25720220"
+url: "https://gamesilkies.com"
+repository-code: "https://github.com/OzFlor/poultry-logs"
+license: "CC-BY-NC-4.0"
